@@ -1,7 +1,7 @@
 # Learning agenda for Eliash-curator
 
 Status: initial questions and recording guide, not a technical specification.
-Related: [first concept](CONCEPT.md).
+Related: [first concept](CONCEPT.md), [implementation plan](IMPLEMENTATION_PLAN.md) and [experience workstream #3](https://github.com/apenczolgolonabijorbiper/eliash-curator/issues/3).
 
 Eliash should learn from how [Research Notebook](https://github.com/apenczolgolonabijorbiper/research-notebook) is implemented and used. The purpose of these notes is to preserve useful experience before turning it into shared machinery.
 
@@ -71,6 +71,6 @@ This is a learning path, not a mandatory release ceremony or a substitute for ve
 
 When observations justify a change, update the concept and link the reason. Keep a brief record of decisions that explain the current direction. Avoid silently promoting a speculation into a supported capability.
 
-Technical specifications, compatibility commitments and implementation backlogs can follow once there is enough concrete behavior to describe. Any later specifications must evolve with their implementing routines rather than becoming a separate, stale description.
+The [implementation plan](IMPLEMENTATION_PLAN.md) now tracks the learning, extraction and delivery work. Technical specifications and backend/interface commitments follow once there is enough concrete behavior to describe. Any later specifications must evolve with their implementing routines rather than becoming a separate, stale description.
 
 Research Notebook remains free to solve its immediate needs while these abstractions emerge. Work in this repository should not imply that notebook planning has been approved, implemented or released.
