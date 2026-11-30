@@ -5,6 +5,8 @@
 Status: **first concept, open to revision**. Written 25 November 2026.
 This describes the intended role and direction. It does not describe an implemented product or commit to a backend, interface or deployment model.
 
+Planning update, 30 November 2026: see the [phased implementation plan](IMPLEMENTATION_PLAN.md) and [tracker #1](https://github.com/apenczolgolonabijorbiper/eliash-curator/issues/1) for work packages, dependencies and evidence-led delivery.
+
 ## The idea
 
 An application should be able to express what it wants Golem to investigate without rebuilding the collection and preparation work for every source.
@@ -105,7 +107,7 @@ Likewise, Eliash may later be used as embedded reusable routines, through an app
 
 ## Develop the concept through Research Notebook
 
-[Research Notebook](https://github.com/apenczolgolonabijorbiper/research-notebook) is the first application from which Eliash should learn. As reviewed for this concept, its default branch contains an introductory README and its detailed direction is still in [planning PR #14](https://github.com/apenczolgolonabijorbiper/research-notebook/pull/14) and [tracker #1](https://github.com/apenczolgolonabijorbiper/research-notebook/issues/1). The scenarios below are intended opportunities for learning, not claims that those capabilities are already implemented.
+[Research Notebook](https://github.com/apenczolgolonabijorbiper/research-notebook) is the first application from which Eliash should learn. On 30 November 2026 its planning PR #14 is merged and the [implementation plan](https://github.com/apenczolgolonabijorbiper/research-notebook/blob/master/docs/IMPLEMENTATION_PLAN.md) is on master; the repository still contains planning documents rather than a runnable application. Its [tracker #1](https://github.com/apenczolgolonabijorbiper/research-notebook/issues/1) and implementation issues remain open. The scenarios below are intended opportunities for learning, not claims that those capabilities are already implemented.
 
 Research Notebook should be implemented and enhanced for its own useful outcomes. It should not have to wait for a complete Eliash platform, and this concept does not alter its implementation or approval status.
 
@@ -162,9 +164,9 @@ These questions should be answered incrementally through Research Notebook and s
 ## Related projects and reviewed starting points
 
 - [Research Notebook](https://github.com/apenczolgolonabijorbiper/research-notebook), especially [source/provenance #5](https://github.com/apenczolgolonabijorbiper/research-notebook/issues/5), [collection/intake #6](https://github.com/apenczolgolonabijorbiper/research-notebook/issues/6) and [study cycles #7](https://github.com/apenczolgolonabijorbiper/research-notebook/issues/7).
-- [Research Notebook planning PR #14](https://github.com/apenczolgolonabijorbiper/research-notebook/pull/14), reviewed at head `b523fa5671543a15caf79647eb39950945c7c4e9`. Its evolving implementation should supply new evidence rather than freeze this concept to the proposal.
+- [Research Notebook planning PR #14](https://github.com/apenczolgolonabijorbiper/research-notebook/pull/14), originally reviewed at head `b523fa5671543a15caf79647eb39950945c7c4e9`, merged on 28 November 2026. Its evolving implementation should supply new evidence rather than freeze this concept to the proposal.
 - [Chelm-host](https://github.com/apenczolgolonabijorbiper/chelm-host).
 - [Golem14-harness](https://github.com/apenczolgolonabijorbiper/golem14-harness).
 - [Shem-cognizer](https://github.com/apenczolgolonabijorbiper/shem-cognizer).
 
-This concept creates no runnable connector, background process, host capability, deployment or implementation commitment. It is a starting point for discussion and evidence-led development.
+This concept and its companion plan describe intended work, not a runnable connector, background process, host capability or deployment. Implementation proceeds through the linked work packages and observed learning.
